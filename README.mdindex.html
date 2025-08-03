@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mon Site Personnel</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: #f0f2f5;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #4a90e2;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      margin: 0;
+      font-weight: 700;
+      font-size: 2rem;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 15px;
+    }
+    section {
+      margin-bottom: 50px;
+    }
+    h2 {
+      border-bottom: 3px solid #4a90e2;
+      padding-bottom: 8px;
+      margin-bottom: 15px;
+      font-weight: 700;
+      color: #4a90e2;
+    }
+    .skills-list {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .skills-list li {
+      background-color: #4a90e2;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 20px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .portfolio-item {
+      background: white;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgb(0 0 0 / 0.1);
+    }
+    .portfolio-item h3 {
+      margin: 0 0 8px 0;
+      color: #333;
+    }
+    .contact-form {
+      max-width: 500px;
+    }
+    .contact-form label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 600;
+    }
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+      font-family: inherit;
+      resize: vertical;
+    }
+    .contact-form button {
+      background-color: #4a90e2;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      border-radius: 5px;
+      font-weight: 700;
+      transition: background-color 0.3s ease;
+    }
+    .contact-form button:hover {
+      background-color: #357abd;
+    }
+    footer {
+      text-align: center;
+      padding: 20px 0;
+      background-color: #222;
+      color: #bbb;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 600px) {
+      nav a {
+        margin: 0 8px;
+        font-size: 0.9rem;
+      }
+      .skills-list {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>NF KONAN</h1>
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#competences">Compétences</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil">
+      <h2>Bienvenue</h2>
+      <p>Bonjour ! Je suis NF KONAN, passionné par la technologie, le développement web et la création de projets innovants. Ce site est une vitrine de mon travail et de mes compétences. N’hésitez pas à me contacter pour toute collaboration.</p>
+    </section>
+
+    <section id="apropos">
+      <h2>À propos</h2>
+      <p>Je suis développeur web avec une expérience en création de sites modernes et performants. J'aime relever des défis techniques et apprendre constamment de nouvelles technologies.</p>
+    </section>
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <ul class="skills-list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>Node.js</li>
+        <li>Python</li>
+        <li>SEO</li>
+        <li>Marketing Digital</li>
+      </ul>
+    </section>
+
+    <section id="portfolio">
+      <h2>Portfolio</h2>
+      <div class="portfolio-item">
+        <h3>Projet 1 - Site vitrine</h3>
+        <p>Création d’un site vitrine responsive pour une PME locale avec intégration de formulaire de contact.</p>
+      </div>
+      <div class="portfolio-item">
+        <h3>Projet 2 - Blog personnel</h3>
+        <p>Développement d’un blog avec système de gestion de contenu simple et interface intuitive.</p>
+      </div>
+      <div class="portfolio-item">
+        <h3>Projet 3 - Application web</h3>
+        <p>Application web de gestion de tâches avec notifications en temps réel et interface conviviale.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form class="contact-form" action="mailto:tonemail@example.com" method="post" enctype="text/plain">
+        <label for="name">Nom complet</label>
+        <input type="text" id="name" name="name" placeholder="Ton nom" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Ton adresse email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" placeholder="Ton message" required></textarea>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 NF KONAN - Tous droits réservés
+  </footer>
+
+</body>
+          </html>
